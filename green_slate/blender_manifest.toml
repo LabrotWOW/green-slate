@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "green_slate"
+name = "Green Slate"
+tagline = "Green, grey and black accents for Blender"
+version = "1.0.0"
+type = "add-on"
+maintainer = "Видео Хак"
+license = ["SPDX:GPL-3.0-or-later"]
+blender_version_min = "5.3.0"
+tags = ["User Interface"]
